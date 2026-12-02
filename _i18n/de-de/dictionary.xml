@@ -975,4 +975,10 @@
   <block id="8ad3eb5eca42a4379abc9f1c9a2f829a" category="paragraph">Für Ihre Cloud Volumes ONTAP Systeme erhalten Sie möglicherweise in der Console eine Aufforderung zum Upgrade auf diesen Hotfix. Dieser Hotfix wird jedoch nur unterstützt, wenn die Version des Console Agent 4.12.0 oder höher ist. Wenn die Version des Console Agent älter als 4.12.0 ist, kann die Aufforderung ignoriert werden.</block>
   <block id="08853958e0db62fd50058fd45b355d7a" category="inline-link-macro">Console Agent 4.12.0</block>
   <block id="8e8b20b71032c4ee10ed609d1fc74995" category="paragraph"><block ref="8e8b20b71032c4ee10ed609d1fc74995" category="inline-link-macro-rx"></block></block>
+  <block id="1648646256ac3203b40c3c723b0ef857" category="section-title">9.18.1 P9 (30. November 2026)</block>
+  <block id="f665a4c77e40d3ab0cf141631a30cbf0" category="paragraph">Der Cloud Volumes ONTAP 9.18.1 P9 Patch ist jetzt für die Bereitstellung und das Upgrade in AWS, Azure und Google Cloud verfügbar. Die Console zeigt einen Hinweis zum Upgrade Ihrer bestehenden Systeme auf diese Patch-Version an.</block>
+  <block id="4b99ccc66c896711e2667fd1c7cc5a70" category="inline-link-macro">Sehen Sie sich die Liste der im P9 Patch behobenen Fehler an</block>
+  <block id="c1889df25d79fa016596e29cad1a4c88" category="paragraph"><block ref="42fdf0b515afe67838c0d9e641819791" category="inline-link-macro-rx"></block> (NetApp Support-Website-Anmeldung erforderlich).</block>
+  <block id="e02e89f712d7dd2cb50ea3f0155fe99e" category="section-title">9.18.1P8HF2 (30. November 2026)</block>
+  <block id="a0009fcc6ba7a5617d6f8a0e7ac01573" category="paragraph">Der Patch 9.18.1P8HF2 ist ab sofort für Cloud Volumes ONTAP für alle Cloud-Anbieter verfügbar. Dieser Patch ist mit ONTAP Hotfix für Version 9.18.1 kompatibel.</block>
 </blocks>
